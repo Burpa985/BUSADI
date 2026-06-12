@@ -8,8 +8,8 @@ from functions import (
     chart_heatmap,
 )
 
-PATH_2025 = r"C:\Users\Admin\Desktop\BUSADI\BUSADI Events 2025.csv"
-PATH_2026 = r"C:\Users\Admin\Desktop\BUSADI\BUSADI Events 2026.csv"
+PATH_2025 = "BUSADI Events 2025.csv"
+PATH_2026 = "BUSADI Events 2026.csv"
 
 NAVY = "#002147"
 GOLD = "#FFD100"
